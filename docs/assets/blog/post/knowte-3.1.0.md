@@ -10,7 +10,7 @@ This release includes fixes for Markdown formatting and PDF checkbox exports, mo
 
 Here’s the full change log:
 
-## [3.1.0] - 2026-11-15
+## [3.1.0] - 2026-11-27
 
 ### Added
 
