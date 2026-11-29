@@ -16,23 +16,31 @@ Here’s the full change log:
 
 - Optional skip trash for empty notes
 - Markdown highlight functionality
-- Note tagging functionality, including search in tags
+- Note tagging functionality including search in tags
 - Archiving of notebooks
-- Linking of Markdown notes to each other
+- Linking of markdown notes to each other
 - Collection backup functionality
+- Colored titles for markdown notes
+- Synchronized scrolling for markdown notes
+- Adwaita theme because Linux deserves some love
+- Code coloring based on programming language
+- Mermaid.js support for markdown notes
 
 ### Changed
 
 - Upgraded components to fix vulnerabilities
+- Improved note search
+- Faster note opening
+- More secure note encryption
 
 ### Fixed
 
-- Bold is not bold in Markdown on Windows
-- Pressing Tab in a note makes the cursor disappear
-- Images are not encrypted when encrypting a Markdown note
+- Bold is not bold in markdown on Windows
+- Pressing 'Tab' in a note makes the cursor disappear
+- Images are not encrypted when encrypting markdown note
 - Menu item selection not bold enough
 - Checkboxes are exported to PDF as bullet points
-- Open notes remain invisible when an external monitor is disconnected
+- Open notes remain invisible when external monitor is disconnected
 - Loading and saving a note hangs the UI when the disk is slow
 - The notebooks menu on the note window opens too far to the right and is too narrow the first time
 - Many UI fixes and tweaks
