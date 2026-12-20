@@ -1,3 +1,7 @@
+## [Dopamine 3.0.13](/site/blog/post/dopamine-3.0.13)
+
+Posted by [digimezzo](https://github.com/digimezzo/) on December 20, 2026
+
 ## [Knowte 3.1.0](/site/blog/post/knowte-3.1.0)
 
 Posted by [digimezzo](https://github.com/digimezzo/) on November 28, 2026
