@@ -1,3 +1,7 @@
+## [Dopamine 3.0.14](/site/blog/post/dopamine-3.0.14)
+
+Posted by [digimezzo](https://github.com/digimezzo/) on December 23, 2026
+
 ## [Dopamine 3.0.13](/site/blog/post/dopamine-3.0.13)
 
 Posted by [digimezzo](https://github.com/digimezzo/) on December 20, 2026
